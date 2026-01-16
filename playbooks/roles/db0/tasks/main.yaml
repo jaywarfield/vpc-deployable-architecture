@@ -1,0 +1,4 @@
+---
+# Install MySQL and configure MySQL sourcedb for wordpress
+
+- include: create-wordpress-db.yaml
